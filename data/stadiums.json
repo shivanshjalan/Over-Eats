@@ -1,0 +1,611 @@
+{
+  "stadiums": [
+    {
+      "id": "wankhede",
+      "name": "Wankhede Stadium",
+      "city": "Mumbai",
+      "teamHint": "Mumbai blues, sea breeze, last-over noise",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Wankhede%20Stadium.jpg?width=1400",
+      "credit": "Wikimedia Commons / G patkar / CC BY-SA 3.0",
+      "stalls": [
+        {
+          "id": "wankhede-chaat",
+          "name": "Marine Drive Chaat Corner",
+          "section": "North Stand A12",
+          "crowd": "Moderate",
+          "wait_time": 8,
+          "rating": 4.58,
+          "votes": 67,
+          "menu": [
+            {
+              "id": "sev-puri",
+              "name": "Sev Puri Cup",
+              "price": 90,
+              "prep": 4,
+              "type": "veg"
+            },
+            {
+              "id": "vada-pav",
+              "name": "Stadium Vada Pav",
+              "price": 70,
+              "prep": 3,
+              "type": "veg"
+            },
+            {
+              "id": "bhel",
+              "name": "Mumbai Bhel",
+              "price": 85,
+              "prep": 5,
+              "type": "veg"
+            },
+            {
+              "id": "water-chaat",
+              "name": "Water Bottle",
+              "price": 50,
+              "prep": 1,
+              "type": "veg"
+            }
+          ]
+        },
+        {
+          "id": "wankhede-biryani",
+          "name": "Boundary Biryani Hub",
+          "section": "Sachin Stand B04",
+          "crowd": "Crowded",
+          "wait_time": 16,
+          "rating": 4.28,
+          "votes": 81,
+          "menu": [
+            {
+              "id": "chicken-biryani",
+              "name": "Chicken Dum Biryani",
+              "price": 220,
+              "prep": 9,
+              "type": "non-veg"
+            },
+            {
+              "id": "veg-biryani",
+              "name": "Veg Handi Biryani",
+              "price": 170,
+              "prep": 8,
+              "type": "veg"
+            },
+            {
+              "id": "raita",
+              "name": "Cooling Raita Cup",
+              "price": 45,
+              "prep": 1,
+              "type": "veg"
+            },
+            {
+              "id": "water-biryani",
+              "name": "Water Bottle",
+              "price": 55,
+              "prep": 1,
+              "type": "veg"
+            }
+          ]
+        },
+        {
+          "id": "wankhede-drinks",
+          "name": "Sea Face Cold Drinks",
+          "section": "Garware Pavilion C02",
+          "crowd": "Not Busy",
+          "wait_time": 4,
+          "rating": 4.1,
+          "votes": 41,
+          "menu": [
+            {
+              "id": "nimbu",
+              "name": "Nimbu Soda",
+              "price": 80,
+              "prep": 2,
+              "type": "veg"
+            },
+            {
+              "id": "kokum",
+              "name": "Kokum Cooler",
+              "price": 110,
+              "prep": 3,
+              "type": "veg"
+            },
+            {
+              "id": "water",
+              "name": "Water Bottle",
+              "price": 40,
+              "prep": 1,
+              "type": "veg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eden",
+      "name": "Eden Gardens",
+      "city": "Kolkata",
+      "teamHint": "Kolkata roar, floodlights, classic cricket theatre",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Eden%20Gardens%20Kolkata.jpg?width=1400",
+      "credit": "Wikimedia Commons / CC licensed image",
+      "stalls": [
+        {
+          "id": "eden-rolls",
+          "name": "Kolkata Roll Zone",
+          "section": "Club House E08",
+          "crowd": "Crowded",
+          "wait_time": 14,
+          "rating": 4.7,
+          "votes": 91,
+          "menu": [
+            {
+              "id": "egg-roll",
+              "name": "Double Egg Roll",
+              "price": 130,
+              "prep": 6,
+              "type": "egg"
+            },
+            {
+              "id": "paneer-roll",
+              "name": "Paneer Kathi Roll",
+              "price": 155,
+              "prep": 7,
+              "type": "veg"
+            },
+            {
+              "id": "chicken-roll",
+              "name": "Chicken Kathi Roll",
+              "price": 180,
+              "prep": 8,
+              "type": "non-veg"
+            },
+            {
+              "id": "water-rolls",
+              "name": "Water Bottle",
+              "price": 50,
+              "prep": 1,
+              "type": "veg"
+            }
+          ]
+        },
+        {
+          "id": "eden-chaat",
+          "name": "Howrah Chaat Corner",
+          "section": "High Court End F11",
+          "crowd": "Moderate",
+          "wait_time": 9,
+          "rating": 4.2,
+          "votes": 53,
+          "menu": [
+            {
+              "id": "puchka",
+              "name": "Puchka Tray",
+              "price": 95,
+              "prep": 5,
+              "type": "veg"
+            },
+            {
+              "id": "jhalmuri",
+              "name": "Jhalmuri Cone",
+              "price": 70,
+              "prep": 3,
+              "type": "veg"
+            },
+            {
+              "id": "cutlet",
+              "name": "Veg Cutlet",
+              "price": 100,
+              "prep": 5,
+              "type": "veg"
+            },
+            {
+              "id": "water-chaat",
+              "name": "Water Bottle",
+              "price": 45,
+              "prep": 1,
+              "type": "veg"
+            }
+          ]
+        },
+        {
+          "id": "eden-drinks",
+          "name": "Knight Riders Cold Drinks",
+          "section": "B Block G03",
+          "crowd": "Not Busy",
+          "wait_time": 5,
+          "rating": 4.0,
+          "votes": 38,
+          "menu": [
+            {
+              "id": "aam-panna",
+              "name": "Aam Panna",
+              "price": 90,
+              "prep": 2,
+              "type": "veg"
+            },
+            {
+              "id": "cold-coffee",
+              "name": "Cold Coffee",
+              "price": 130,
+              "prep": 4,
+              "type": "veg"
+            },
+            {
+              "id": "cola",
+              "name": "Cola Cup",
+              "price": 80,
+              "prep": 1,
+              "type": "veg"
+            },
+            {
+              "id": "water-drinks",
+              "name": "Water Bottle",
+              "price": 40,
+              "prep": 1,
+              "type": "veg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chinnaswamy",
+      "name": "Chinnaswamy Stadium",
+      "city": "Bangalore",
+      "teamHint": "Bengaluru lights, compact boundaries, electric crowd",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Chinnaswamy%20Stadium.jpg?width=1400",
+      "credit": "Wikimedia Commons / Aniket Suryavanshi / CC BY 2.0",
+      "stalls": [
+        {
+          "id": "chinna-burger",
+          "name": "Powerplay Burger Zone",
+          "section": "Pavilion Terrace P06",
+          "crowd": "Moderate",
+          "wait_time": 10,
+          "rating": 4.4,
+          "votes": 67,
+          "menu": [
+            {
+              "id": "crispy-aloo",
+              "name": "Crispy Aloo Burger",
+              "price": 140,
+              "prep": 6,
+              "type": "veg"
+            },
+            {
+              "id": "chicken-burger",
+              "name": "Smoky Chicken Burger",
+              "price": 210,
+              "prep": 8,
+              "type": "non-veg"
+            },
+            {
+              "id": "fries",
+              "name": "Peri Peri Fries",
+              "price": 110,
+              "prep": 4,
+              "type": "veg"
+            },
+            {
+              "id": "water-burger",
+              "name": "Water Bottle",
+              "price": 55,
+              "prep": 1,
+              "type": "veg"
+            }
+          ]
+        },
+        {
+          "id": "chinna-dosa",
+          "name": "Bangalore Dosa Dugout",
+          "section": "M Cubbon Stand M13",
+          "crowd": "Crowded",
+          "wait_time": 18,
+          "rating": 4.8,
+          "votes": 103,
+          "menu": [
+            {
+              "id": "masala-dosa",
+              "name": "Mini Masala Dosa",
+              "price": 130,
+              "prep": 7,
+              "type": "veg"
+            },
+            {
+              "id": "idli",
+              "name": "Idli Sambar Bowl",
+              "price": 95,
+              "prep": 4,
+              "type": "veg"
+            },
+            {
+              "id": "filter-coffee",
+              "name": "Filter Coffee",
+              "price": 80,
+              "prep": 3,
+              "type": "veg"
+            },
+            {
+              "id": "water-dosa",
+              "name": "Water Bottle",
+              "price": 45,
+              "prep": 1,
+              "type": "veg"
+            }
+          ]
+        },
+        {
+          "id": "chinna-drinks",
+          "name": "RCB Cold Drinks Stand",
+          "section": "East Lower E01",
+          "crowd": "Not Busy",
+          "wait_time": 3,
+          "rating": 4.1,
+          "votes": 39,
+          "menu": [
+            {
+              "id": "lime-soda",
+              "name": "Lime Soda",
+              "price": 75,
+              "prep": 2,
+              "type": "veg"
+            },
+            {
+              "id": "iced-tea",
+              "name": "Peach Iced Tea",
+              "price": 120,
+              "prep": 3,
+              "type": "veg"
+            },
+            {
+              "id": "water",
+              "name": "Water Bottle",
+              "price": 40,
+              "prep": 1,
+              "type": "veg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "narendra-modi",
+      "name": "Narendra Modi Stadium",
+      "city": "Ahmedabad",
+      "teamHint": "World's biggest cricket bowl, huge queues, huge noise",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Narendra%20Modi%20Stadium%20view%20from%20the%20gallery.jpg?width=1400",
+      "credit": "Wikimedia Commons / A Cricket Premi / CC BY-SA 4.0",
+      "stalls": [
+        {
+          "id": "modi-dhokla",
+          "name": "Motera Dhokla House",
+          "section": "Gate 3 Plaza",
+          "crowd": "Not Busy",
+          "wait_time": 6,
+          "rating": 4.5,
+          "votes": 82,
+          "menu": [
+            {
+              "id": "khaman",
+              "name": "Khaman Dhokla Box",
+              "price": 110,
+              "prep": 4,
+              "type": "veg"
+            },
+            {
+              "id": "fafda",
+              "name": "Fafda Jalebi Combo",
+              "price": 150,
+              "prep": 6,
+              "type": "veg"
+            },
+            {
+              "id": "chaas",
+              "name": "Masala Chaas",
+              "price": 70,
+              "prep": 2,
+              "type": "veg"
+            },
+            {
+              "id": "water-dhokla",
+              "name": "Water Bottle",
+              "price": 45,
+              "prep": 1,
+              "type": "veg"
+            }
+          ]
+        },
+        {
+          "id": "modi-biryani",
+          "name": "Final Over Biryani Hub",
+          "section": "Lower Bowl L22",
+          "crowd": "Moderate",
+          "wait_time": 12,
+          "rating": 4.2,
+          "votes": 74,
+          "menu": [
+            {
+              "id": "veg-biryani",
+              "name": "Veg Biryani Bowl",
+              "price": 165,
+              "prep": 8,
+              "type": "veg"
+            },
+            {
+              "id": "chicken-tikka-biryani",
+              "name": "Chicken Tikka Biryani",
+              "price": 230,
+              "prep": 10,
+              "type": "non-veg"
+            },
+            {
+              "id": "gulab",
+              "name": "Gulab Jamun Cup",
+              "price": 80,
+              "prep": 1,
+              "type": "veg"
+            },
+            {
+              "id": "water-biryani",
+              "name": "Water Bottle",
+              "price": 55,
+              "prep": 1,
+              "type": "veg"
+            }
+          ]
+        },
+        {
+          "id": "modi-drinks",
+          "name": "Ahmedabad Cold Drinks Stand",
+          "section": "Upper Tier U09",
+          "crowd": "Crowded",
+          "wait_time": 15,
+          "rating": 3.9,
+          "votes": 58,
+          "menu": [
+            {
+              "id": "sugarcane",
+              "name": "Sugarcane Juice",
+              "price": 100,
+              "prep": 4,
+              "type": "veg"
+            },
+            {
+              "id": "lemon-ice",
+              "name": "Lemon Ice Cup",
+              "price": 90,
+              "prep": 3,
+              "type": "veg"
+            },
+            {
+              "id": "water",
+              "name": "Water Bottle",
+              "price": 40,
+              "prep": 1,
+              "type": "veg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "arun-jaitley",
+      "name": "Arun Jaitley Stadium",
+      "city": "Delhi",
+      "teamHint": "Kotla energy, tight stands, spicy snacks",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Arun%20Jaitley%20stadium.jpg?width=1400",
+      "credit": "Wikimedia Commons / Ciell / CC BY-SA 4.0",
+      "stalls": [
+        {
+          "id": "delhi-chaat",
+          "name": "Kotla Chaat Corner",
+          "section": "Ambedkar Stand A05",
+          "crowd": "Crowded",
+          "wait_time": 17,
+          "rating": 4.6,
+          "votes": 88,
+          "menu": [
+            {
+              "id": "aloo-chaat",
+              "name": "Aloo Chaat Bowl",
+              "price": 105,
+              "prep": 5,
+              "type": "veg"
+            },
+            {
+              "id": "raj-kachori",
+              "name": "Raj Kachori",
+              "price": 145,
+              "prep": 7,
+              "type": "veg"
+            },
+            {
+              "id": "kulfi",
+              "name": "Matka Kulfi",
+              "price": 90,
+              "prep": 2,
+              "type": "veg"
+            },
+            {
+              "id": "water-chaat",
+              "name": "Water Bottle",
+              "price": 50,
+              "prep": 1,
+              "type": "veg"
+            }
+          ]
+        },
+        {
+          "id": "delhi-burger",
+          "name": "Capital Burger Zone",
+          "section": "Hill A Stand H02",
+          "crowd": "Moderate",
+          "wait_time": 11,
+          "rating": 4.0,
+          "votes": 47,
+          "menu": [
+            {
+              "id": "paneer-burger",
+              "name": "Paneer Tikka Burger",
+              "price": 160,
+              "prep": 7,
+              "type": "veg"
+            },
+            {
+              "id": "chicken-burger",
+              "name": "Chicken Seekh Burger",
+              "price": 210,
+              "prep": 8,
+              "type": "non-veg"
+            },
+            {
+              "id": "nachos",
+              "name": "Masala Nachos",
+              "price": 125,
+              "prep": 4,
+              "type": "veg"
+            },
+            {
+              "id": "water-burger",
+              "name": "Water Bottle",
+              "price": 55,
+              "prep": 1,
+              "type": "veg"
+            }
+          ]
+        },
+        {
+          "id": "delhi-drinks",
+          "name": "Delhi Cold Drinks Stand",
+          "section": "DDCA Lounge D01",
+          "crowd": "Not Busy",
+          "wait_time": 4,
+          "rating": 4.3,
+          "votes": 52,
+          "menu": [
+            {
+              "id": "jaljeera",
+              "name": "Jaljeera Cooler",
+              "price": 85,
+              "prep": 2,
+              "type": "veg"
+            },
+            {
+              "id": "lassi",
+              "name": "Sweet Lassi",
+              "price": 120,
+              "prep": 3,
+              "type": "veg"
+            },
+            {
+              "id": "water",
+              "name": "Water Bottle",
+              "price": 40,
+              "prep": 1,
+              "type": "veg"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

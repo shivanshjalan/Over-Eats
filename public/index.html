@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bite-Sync Stadium Intelligence</title>
+    <link rel="stylesheet" href="/styles.css">
+  </head>
+  <body>
+    <main class="shell">
+      <section class="topbar">
+        <div>
+          <p class="eyebrow">IPL 2026 Stadium Ops</p>
+          <h1>Bite-Sync Intelligence Engine</h1>
+        </div>
+        <div class="health-strip">
+          <span id="storeMode">review store</span>
+          <strong id="reviewCount">0 live reviews</strong>
+        </div>
+      </section>
+
+      <section class="ops-grid">
+        <div class="map-panel">
+          <div class="panel-head">
+            <div>
+              <p class="eyebrow">Stadium_Map_v2</p>
+              <h2>Live Heatmap</h2>
+            </div>
+            <div class="legend">
+              <span><i class="dot green"></i>High</span>
+              <span><i class="dot amber"></i>Watch</span>
+              <span><i class="dot red"></i>Avoid</span>
+            </div>
+          </div>
+          <div class="stadium-map" id="stadiumMap" aria-label="Live stadium heatmap"></div>
+        </div>
+
+        <div class="agent-panel">
+          <div class="panel-head">
+            <div>
+              <p class="eyebrow">Background Agents</p>
+              <h2>Decision Feed</h2>
+            </div>
+          </div>
+          <div class="agent-feed" id="agentFeed"></div>
+        </div>
+      </section>
+
+      <section class="vendor-section">
+        <div class="panel-head">
+          <div>
+            <p class="eyebrow">Threshold Guardian</p>
+            <h2>Vendor Control Tower</h2>
+          </div>
+          <div class="toolbar">
+            <label class="search-field">
+              <span>Search</span>
+              <input id="stallSearch" type="search" placeholder="stall, stand, item">
+            </label>
+            <label class="toggle-field">
+              <input id="openOnly" type="checkbox">
+              <span>Open only</span>
+            </label>
+            <button id="injectBadReview" class="action-button danger" type="button">Send Low Review</button>
+          </div>
+        </div>
+        <div class="quick-stats" id="quickStats"></div>
+        <div class="budget-advisor">
+          <div class="budget-copy">
+            <p class="eyebrow">Budget Advisor</p>
+            <h3>Find what fits before you join the queue</h3>
+          </div>
+          <label class="budget-field">
+            <span>Rs</span>
+            <input id="budgetInput" type="number" min="0" step="10" inputmode="numeric" placeholder="Enter budget">
+          </label>
+          <div class="budget-results" id="budgetResults"></div>
+        </div>
+        <div class="vendor-grid" id="vendorGrid"></div>
+      </section>
+    </main>
+    <script src="/app.js" type="module"></script>
+  </body>
+</html>
